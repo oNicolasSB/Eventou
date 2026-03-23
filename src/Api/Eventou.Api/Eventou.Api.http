@@ -1,0 +1,6 @@
+@Eventou.Api_HostAddress = http://localhost:5058
+
+GET {{Eventou.Api_HostAddress}}/hello-world
+Accept: application/json
+
+###
